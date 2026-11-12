@@ -1,6 +1,6 @@
 // Offline cache for Occhio. Stale-while-revalidate on the app shell:
 // opens instantly from cache, fetches updates in the background.
-const CACHE = 'occhio-1.0.0-mvkiw8mm';
+const CACHE = 'occhio-1.1.0-mwe7b7zd';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './apple-touch-icon.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (e) => {
